@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PROShine Detailing — Детейлинг в Новосибирске</title>
+    <meta name="description" content="Премиальный детейлинг в Новосибирске. Полировка, керамика, химчистка, защита кузова и салона." />
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom tweaks on top of Tailwind */
+      :root { --glass: rgba(255,255,255,0.04); }
+      .glass { background: linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02)); backdrop-filter: blur(8px); }
+      .glass-strong { background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(255,255,255,0.03)); backdrop-filter: blur(12px); }
+      .accent { color: #9be7ff; }
+      .btn-accent { background: linear-gradient(90deg,#0ea5a4,#06b6d4); }
+      /* Smooth scrolling for anchor navigation */
+      html { scroll-behavior: smooth; }
+      /* FAQ animation helper */
+      .faq-answer { overflow: hidden; transition: max-height 300ms ease, padding 200ms ease, opacity 200ms ease; padding-top: 0; padding-bottom: 0; opacity: 0; }
+      .faq-answer.open { padding-top: 0.75rem; padding-bottom: 0.5rem; opacity: 1; }
+      /* Dark style for service select and options so items are clearly visible */
+      select[name="service"], select[name="service"] option {
+        background-color: #0f172a; /* bg-slate-900 */
+        color: #ffffff;
+      }
+      /* On some mobile browsers options inherit system styles; we keep the select dark as primary measure */
+    </style>
+  </head>
+  <body class="min-h-screen bg-gradient-to-br from-slate-900 via-gray-900 to-black text-slate-100 antialiased">
+    <div class="max-w-6xl mx-auto px-6 py-12">
+      <header class="flex items-center justify-between mb-8">
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-lg glass flex items-center justify-center">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-teal-300">
+              <path d="M3 12L7 8L13 14L21 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-2xl font-semibold">PROShine Detailing</h1>
+            <p class="text-sm text-slate-400">Премиальный детейлинг — Новосибирск</p>
+          </div>
+        </div>
+        <nav class="hidden md:flex gap-6 items-center text-slate-300">
+          <a href="#services" class="hover:underline">Услуги</a>
+          <a href="#calculator" class="hover:underline">Калькулятор</a>
+          <a href="#reviews" class="hover:underline">Отзывы</a>
+          <a href="#contact" class="btn-accent text-black px-4 py-2 rounded-md text-sm font-medium">Записаться</a>
+        </nav>
+      </header>
+
+      <!-- Hero -->
+      <section class="glass-strong rounded-2xl p-8 mb-10 shadow-lg">
+        <div class="md:flex md:items-center md:gap-8">
+          <div class="md:flex-1">
+            <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">Премиальный детейлинг<br class="hidden md:block"/> для вашего авто</h2>
+            <p class="mt-4 text-slate-300 max-w-xl">Керамическое покрытие, полировка кузова, химчистка салона и защита лакокрасочного покрытия. Работаем с премиум-классом и спорткарами.</p>
+            <div class="mt-6 flex gap-3">
+              <a href="#calculator" class="btn-accent px-5 py-3 rounded-md text-black font-semibold">Рассчитать стоимость</a>
+              <a href="#services" class="px-5 py-3 rounded-md border border-slate-700 text-slate-200">Наши услуги</a>
+            </div>
+            <div class="mt-6 text-sm text-slate-400">Работаем с доставкой по городу. Гарантия качества на работы и покрытия.</div>
+          </div>
+          <div class="md:w-96 mt-6 md:mt-0">
+            <div class="rounded-xl overflow-hidden glass p-4">
+              <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=2e1a2f3c7d5a8b9c" alt="car" class="w-full h-56 object-cover rounded-lg border border-slate-700/50"/>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- (Gallery removed — using "Наши работы" section below) -->
+
+      <!-- Our works -->
+      <section id="ourWorks" class="mb-12">
+        <h3 class="text-2xl font-bold mb-4">Наши работы</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="glass rounded-xl overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Керамика — автомобиль" class="w-full h-52 object-cover" />
+            <div class="p-4">
+              <div class="font-semibold">Нанесение керамики</div>
+              <div class="text-slate-400 text-sm mt-2">Глубокий блеск и защита лакокраски на годы — видимый эффект и стойкость к загрязнениям.</div>
+            </div>
+          </div>
+          <div class="glass rounded-xl overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Полировка — автомобиль" class="w-full h-52 object-cover" />
+            <div class="p-4">
+              <div class="font-semibold">Полировка кузова</div>
+              <div class="text-slate-400 text-sm mt-2">Удалили царапины и восстановили отражение — автомобиль выглядит как новый.</div>
+            </div>
+          </div>
+          <div class="glass rounded-xl overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1558981403-c5f9891b9d59?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Химчистка салона — интерьер" class="w-full h-52 object-cover" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1549921296-3e4e3f8a9de7?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3'" />
+            <div class="p-4">
+              <div class="font-semibold">Глубокая химчистка</div>
+              <div class="text-slate-400 text-sm mt-2">Удаление запахов и въевшихся загрязнений — салон восстановлен до идеального состояния.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why choose us -->
+      <section id="why" class="mb-12">
+        <h3 class="text-2xl font-bold mb-4">Почему выбирают нас</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="glass rounded-xl p-6 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-md bg-slate-800 flex items-center justify-center">✨</div>
+            <div>
+              <div class="font-semibold">Премиальное качество</div>
+              <div class="text-slate-400 text-sm">Работаем с профессиональными материалами и оборудованием.</div>
+            </div>
+          </div>
+          <div class="glass rounded-xl p-6 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-md bg-slate-800 flex items-center justify-center">⏱️</div>
+            <div>
+              <div class="font-semibold">Быстро и аккуратно</div>
+              <div class="text-slate-400 text-sm">Оптимальные сроки без потери качества.</div>
+            </div>
+          </div>
+          <div class="glass rounded-xl p-6 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-md bg-slate-800 flex items-center justify-center">🔒</div>
+            <div>
+              <div class="font-semibold">Гарантия результата</div>
+              <div class="text-slate-400 text-sm">Гарантийный срок на покрытия и работы.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Services -->
+      <section id="services" class="mb-12">
+        <h3 class="text-2xl font-bold mb-4">Услуги и цены</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="glass rounded-xl p-6">
+            <h4 class="font-semibold">Полировка кузова</h4>
+            <p class="text-slate-400 text-sm mt-2">Удаление глубоких и легких дефектов. Восстановление блеска.</p>
+            <div class="mt-4 flex items-baseline gap-2">
+              <span class="text-2xl font-extrabold">от <span class="whitespace-nowrap">6 000 ₽</span></span>
+              <span class="text-slate-400 text-sm">за автомобиль</span>
+            </div>
+          </div>
+          <div class="glass rounded-xl p-6">
+            <h4 class="font-semibold">Керамическое покрытие</h4>
+            <p class="text-slate-400 text-sm mt-2">Долговременная защита до 5 лет, защита от УФ и загрязнений.</p>
+            <div class="mt-4 flex items-baseline gap-2">
+              <span class="text-2xl font-extrabold">от <span class="whitespace-nowrap">15 000 ₽</span></span>
+              <span class="text-slate-400 text-sm">в зависимости от класса</span>
+            </div>
+          </div>
+          <div class="glass rounded-xl p-6">
+            <h4 class="font-semibold">Химчистка салона</h4>
+            <p class="text-slate-400 text-sm mt-2">Глубокая чистка и восстановление обивки, устранение запахов.</p>
+            <div class="mt-4 flex items-baseline gap-2">
+              <span class="text-2xl font-extrabold">от <span class="whitespace-nowrap">4 500 ₽</span></span>
+              <span class="text-slate-400 text-sm">в зависимости от состояния</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Calculator -->
+      <section id="calculator" class="mb-12 glass rounded-2xl p-6">
+        <h3 class="text-2xl font-bold mb-4">Интерактивный калькулятор стоимости</h3>
+        <p class="text-slate-400 mb-4">Выберите класс авто и услуги — получите мгновенную оценку стоимости.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="md:col-span-2">
+            <label class="block text-sm text-slate-300 mb-2">Класс автомобиля</label>
+            <select id="carClass" class="w-full p-3 rounded-md bg-transparent border border-slate-700">
+              <option value="compact">Компакт (малолитражка)</option>
+              <option value="sedan" selected>Седан / Хэтчбек</option>
+              <option value="suv">SUV / Кроссовер</option>
+              <option value="lux">Люкс / Премиум</option>
+            </select>
+
+            <div class="mt-4">
+              <label class="block text-sm text-slate-300 mb-2">Услуги</label>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <label class="flex items-center gap-3 p-3 border border-slate-700 rounded-md">
+                  <input type="checkbox" data-service="polish" class="service-checkbox" />
+                  <div>
+                    <div class="font-medium">Полировка</div>
+                    <div class="text-xs text-slate-400">Базовая полировка кузова</div>
+                  </div>
+                </label>
+                <label class="flex items-center gap-3 p-3 border border-slate-700 rounded-md">
+                  <input type="checkbox" data-service="ceramic" class="service-checkbox" />
+                  <div>
+                    <div class="font-medium">Керамика</div>
+                    <div class="text-xs text-slate-400">Долговременная защита</div>
+                  </div>
+                </label>
+                <label class="flex items-center gap-3 p-3 border border-slate-700 rounded-md">
+                  <input type="checkbox" data-service="interior" class="service-checkbox" />
+                  <div>
+                    <div class="font-medium">Химчистка</div>
+                    <div class="text-xs text-slate-400">Чистка салона и устранение запахов</div>
+                  </div>
+                </label>
+                <label class="flex items-center gap-3 p-3 border border-slate-700 rounded-md">
+                  <input type="checkbox" data-service="film" class="service-checkbox" />
+                  <div>
+                    <div class="font-medium">Защитная пленка</div>
+                    <div class="text-xs text-slate-400">Частичная или полная оклейка</div>
+                  </div>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-md border border-slate-700">
+            <div class="text-slate-400 text-sm">Итоговая стоимость</div>
+            <div id="totalPrice" class="text-3xl font-extrabold mt-2">0 ₽</div>
+            <div id="breakdown" class="text-sm text-slate-400 mt-3 space-y-1"></div>
+            <button id="bookBtn" class="mt-4 w-full btn-accent text-black py-2 rounded-md">Оставить заявку</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews -->
+      <section id="reviews" class="mb-12">
+        <h3 class="text-2xl font-bold mb-4">Отзывы клиентов</h3>
+        <div class="glass rounded-xl p-6 relative overflow-hidden">
+          <div id="reviewsContainer" class="min-h-[120px]"></div>
+          <div class="absolute right-4 bottom-4 flex gap-2">
+            <button id="prevReview" class="p-2 rounded-md border border-slate-700">◀</button>
+            <button id="nextReview" class="p-2 rounded-md border border-slate-700">▶</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="mb-12 glass rounded-2xl p-6">
+        <h3 class="text-2xl font-bold mb-4">Часто задаваемые вопросы</h3>
+        <div class="space-y-3">
+          <button class="w-full text-left p-4 rounded-md border border-slate-700 flex items-center justify-between faq-item">
+            <span class="font-medium">Как долго держится керамическое покрытие?</span>
+            <span class="text-slate-400">▾</span>
+          </button>
+          <div class="faq-answer rounded-md bg-slate-900/40">Квалифицированное нанесение керамики при правильном уходе держится до 3–5 лет в зависимости от типа покрытия.</div>
+
+          <button class="w-full text-left p-4 rounded-md border border-slate-700 flex items-center justify-between faq-item">
+            <span class="font-medium">Сколько занимает полировка?</span>
+            <span class="text-slate-400">▾</span>
+          </button>
+          <div class="faq-answer rounded-md bg-slate-900/40">В среднем от одного до трёх дней в зависимости от состояния лакокрасочного покрытия и объёма работ.</div>
+
+          <button class="w-full text-left p-4 rounded-md border border-slate-700 flex items-center justify-between faq-item">
+            <span class="font-medium">Можно ли привезти автомобиль в сервис?</span>
+            <span class="text-slate-400">▾</span>
+          </button>
+          <div class="faq-answer rounded-md bg-slate-900/40">Да, у нас есть боксы и возможность выездного обслуживания по городу — уточняйте при записи.</div>
+
+          <button class="w-full text-left p-4 rounded-md border border-slate-700 flex items-center justify-between faq-item">
+            <span class="font-medium">Какая гарантия на работы?</span>
+            <span class="text-slate-400">▾</span>
+          </button>
+          <div class="faq-answer rounded-md bg-slate-900/40">На все работы и покрытия предоставляется гарантия — подробности зависят от услуги и обсуждаются индивидуально.</div>
+        </div>
+      </section>
+
+      <!-- Contact / Form -->
+      <section id="contact" class="glass rounded-2xl p-6">
+        <h3 class="text-2xl font-bold mb-4">Оставить заявку</h3>
+        <form id="contactForm" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <input name="name" required placeholder="Ваше имя" class="md:col-span-1 p-3 rounded-md bg-transparent border border-slate-700" />
+          <input name="phone" required placeholder="Телефон или email" class="md:col-span-1 p-3 rounded-md bg-transparent border border-slate-700" />
+            <select name="service" class="md:col-span-1 p-3 rounded-md bg-slate-900 text-white border border-slate-700">
+            <option>Выберите услугу</option>
+            <option>Полировка</option>
+            <option>Керамика</option>
+            <option>Химчистка</option>
+          </select>
+          <!-- Hidden fields to be populated from calculator -->
+          <input type="hidden" name="carClass" id="form_carClass" />
+          <input type="hidden" name="selectedServices" id="form_selectedServices" />
+          <input type="hidden" name="estimateTotal" id="form_estimateTotal" />
+          <textarea name="message" placeholder="Дополнительная информация (опционально)" class="md:col-span-3 p-3 rounded-md bg-transparent border border-slate-700"></textarea>
+          <div class="md:col-span-3 flex gap-3">
+            <button type="submit" class="btn-accent text-black px-5 py-3 rounded-md">Отправить заявку</button>
+            <button type="reset" class="px-5 py-3 rounded-md border border-slate-700">Очистить</button>
+          </div>
+        </form>
+        <div id="formMessage" class="mt-4 text-slate-300"></div>
+      </section>
+
+      <footer class="mt-12 text-slate-500 text-sm">© PROShine Detailing — Новосибирск · Телефон: +7 (XXX) XXX-XX-XX</footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
